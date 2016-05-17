@@ -37,3 +37,9 @@ DynamoDBに比べCassandraはTTL機能ありのところが良い。TTL機能は
 MongoDBもTTL機能を提供するが、Cassandraの方がTTL機能の取扱容易。
 
 Cassandraの難点は、これをうまく運用できるエンジニアが少ない事。
+
+##突然ビデオカメラが動作しなくなった(5/17)
+
+Cassandraを起動すると動作しなくなる。Rapsberry Pi 3からのUSBの電力供給量が足りないと想定。
+
+給電型USBハブを購入したが、オス-オスUSBケーブルを買うのを忘れた。。。
